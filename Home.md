@@ -29,7 +29,6 @@ automatical, simple:
 <body onload="main()">
 <script src="https://hacknorris-code.github.io/life/things.js"></script>
 <canvas id="main"></canvas>
-<button onclick="next()">NEXT</button>
 <script>
 function main(){
 let game = new GameOfLife('white');
@@ -47,6 +46,7 @@ manual, complex:
 <body onload="main()">
 <script src="https://hacknorris-code.github.io/life/things.js"></script>
 <canvas id="main"></canvas>
+<button onclick="next()">NEXT</button>
 <script>
 function main(){
 let game = new GameOfLife('white', 'grey', 3,true);
